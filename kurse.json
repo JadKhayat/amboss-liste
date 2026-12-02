@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-27",
+ "stand": "2026-12-02",
  "semester": {
   "WS 26/27": "1. klinisches Semester"
  },
@@ -1049,8 +1049,23 @@
    "zeit": "14:15",
    "fach": "Allgemeine Pharmakologie",
    "kurs": "POL-Kurs: Fall 6 (Jonas Grass)",
-   "thema": "Lernziele noch nicht in Ilias. Fall: 22-jähriger Student mit Bauchkoliken, Anämie und Polyneuropathie; Bleivergiftung durch gestrecktes Marihuana (Blei im Vollblut 132 µg/dl). Ilias-Dateien liegen in „PoL 6“.",
-   "artikel": []
+   "thema": "Lernziele aus Ilias: Symptome, Verlauf und Pathomechanismus einer Bleivergiftung; andere Schwermetallvergiftungen (Quecksilber, Thallium, Arsen); Therapie mit spezifischen Antidota (DMPS/DMSA, Ca-EDTA, Penicillamin, Berliner Blau). Fall: 22-jähriger Student mit Bauchkoliken, Anämie und Polyneuropathie; Bleivergiftung durch gestrecktes Marihuana (Leipzig 2007). Ilias-Dateien liegen in „PoL 6“.",
+   "artikel": [
+    {
+     "t": "Erkrankungen durch Metalle",
+     "id": "AQ0RAf",
+     "w": "Blei, Quecksilber, Thallium, Arsen; Chelatbildner (DMPS, EDTA, D-Penicillamin)",
+     "anki": "nid:1722238323039 OR nid:1722239037537 OR nid:1722240377815 OR nid:1722240566907 OR nid:1722242348827 OR nid:1722242445125 OR nid:1722242484329 OR nid:1722242636337 OR nid:1722242905825 OR nid:1722243091222 OR nid:1722243197118 OR nid:1722243579315 OR nid:1722243685058 OR nid:1722243979417 OR nid:1722244104221 OR nid:1722244351220 OR nid:1722247346934 OR nid:1722247518202 OR nid:1722247753912 OR nid:1722247927793 OR nid:1722248637603 OR note:Ankiphil* AMBOSS*:*AQ0RAf*",
+     "ankiN": 21
+    },
+    {
+     "t": "Grundlagen der Akuttoxikologie",
+     "id": "mG0V-h",
+     "w": "Antidot-Tabelle (u. a. DMPS bei Blei/Arsen); schon bei POL Fall 3",
+     "anki": false,
+     "ankiN": 0
+    }
+   ]
   }
  ]
 }
