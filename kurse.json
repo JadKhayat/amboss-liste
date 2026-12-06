@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02",
+ "stand": "2026-12-06",
  "semester": {
   "WS 26/27": "1. klinisches Semester"
  },
@@ -1064,6 +1064,115 @@
      "w": "Antidot-Tabelle (u. a. DMPS bei Blei/Arsen); schon bei POL Fall 3",
      "anki": false,
      "ankiN": 0
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-skillslab-pvk",
+   "datum": "2026-12-07",
+   "zeit": "17:00",
+   "termine": 2,
+   "fach": "Skills Lab",
+   "kurs": "Termin 9 und 10: Periphere Venenverweilkanüle (PVK 1 und 2) (keine Klausur)",
+   "thema": "7. und 8.12. · Termin 9: PVK am Modell legen (Kunstblut); Termin 10: gegenseitig PVK legen. Pre-Test bestehen und Bescheinigung mitbringen, Einwilligung zu Termin 10 mitbringen, Arme bis Mitte Oberarm frei machbar. Unterlagen in „Skillslab/09 Periphere Venenverweilkanüle“. Skills Lab ist kein Klausurfach.",
+   "artikel": [
+    {
+     "t": "Anlage eines peripheren Venenverweilkatheters",
+     "id": "sn0tug",
+     "w": "Material, Punktionsorte, Schritt-für-Schritt-Anlage, Komplikationen",
+     "anki": false,
+     "ankiN": 0
+    },
+    {
+     "t": "Nosokomiale Infektionen",
+     "id": "_f05K2",
+     "w": "Katheterassoziierte Infektionen und Prävention (passt zu den RKI-Empfehlungen im Ordner)",
+     "anki": "nid:1723370269237 OR nid:1723370796511 OR nid:1723370955377 OR nid:1723370991318 OR nid:1723371131338 OR nid:1723371279264 OR nid:1723371409066 OR nid:1723371590964 OR nid:1723372941497 OR nid:1723373025359 OR nid:1723373165971 OR nid:1723373350845 OR nid:1723373466627 OR nid:1723373923472 OR nid:1723374090804 OR nid:1723374675887 OR nid:1723374740622 OR nid:1723374901180 OR nid:1723375747392 OR nid:1723377880962 OR nid:1723378229452 OR nid:1723378554471 OR nid:1723379581878 OR nid:1723380799291 OR nid:1723381392698 OR nid:1723383004294 OR nid:1723385418218 OR nid:1723385537286 OR nid:1723387387829 OR nid:1723387817361 OR nid:1723388898259 OR note:Ankiphil* AMBOSS*:*_f05K2*",
+     "ankiN": 31
+    }
+   ],
+   "keineKlausur": true
+  },
+  {
+   "id": "2026-12-10-klinchemie-entzuendung",
+   "datum": "2026-12-10",
+   "zeit": "13:15",
+   "fach": "Klinische Chemie",
+   "kurs": "Seminar: Entzündung, Gammopathie",
+   "thema": "Laborchemie der Entzündung (Akute-Phase-Proteine, CRP, PCT, BSG, Leukozyten) und monoklonale Gammopathien (Serumelektrophorese, Immunfixation, freie Leichtketten, MGUS, Multiples Myelom). Thema aus MCM; in deinem Ordner noch keine Seminarunterlagen.",
+   "artikel": [
+    {
+     "t": "Fieber und Entzündungsreaktionen",
+     "id": "j50_Pg",
+     "w": "Entzündungsparameter: CRP, PCT, BSG, Akute-Phase-Reaktion",
+     "anki": "nid:1719813968276 OR nid:1719814058284 OR nid:1719814225865 OR nid:1719814370655 OR nid:1719814553562 OR nid:1719814644088 OR nid:1719815115007 OR note:Ankiphil* AMBOSS*:*j50_Pg*",
+     "ankiN": 7
+    },
+    {
+     "t": "Proteinanalytik",
+     "id": "6n0j8g",
+     "w": "Serumelektrophorese, Immunfixation, Paraprotein, freie Leichtketten",
+     "anki": false,
+     "ankiN": 0
+    },
+    {
+     "t": "Multiples Myelom",
+     "id": "5T0ir2",
+     "w": "Monoklonale Gammopathie, MGUS, Diagnostik (M-Gradient, Bence-Jones)",
+     "anki": "nid:1719233627061 OR nid:1719233835545 OR nid:1719234144050 OR nid:1719234239567 OR nid:1719234360323 OR nid:1719234475383 OR nid:1719234669476 OR nid:1719234918924 OR nid:1719235087278 OR nid:1719235179332 OR nid:1719235242344 OR nid:1719236354666 OR nid:1719236470480 OR nid:1719236573382 OR nid:1719236939449 OR nid:1719237002778 OR nid:1719237155067 OR nid:1719237196767 OR nid:1719237349978 OR nid:1719237770807 OR nid:1719238198073 OR nid:1719238338812 OR nid:1719238466376 OR nid:1719238721629 OR nid:1719238849566 OR nid:1719239406754 OR nid:1719239579862 OR nid:1719239795080 OR nid:1719239834153 OR nid:1724527113130 OR nid:1724576842000 OR nid:1724577117842 OR nid:1724577432871 OR note:Ankiphil* AMBOSS*:*5T0ir2*",
+     "ankiN": 33
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-pol-8",
+   "datum": "2026-12-11",
+   "zeit": "14:15",
+   "fach": "Allgemeine Pharmakologie",
+   "kurs": "POL-Kurs: Fall 7 (Peter Henschel)",
+   "thema": "Lernziele aus Ilias: KHK, Angina pectoris und akutes Koronarsyndrom (Symptome, Diagnose, klinische Befunde, EKG); Wirkmechanismen, UAWs und Applikationswege von β-Blockern, Thrombozytenaggregationshemmern, Thrombolytika, HMG-CoA-Reduktasehemmern und anderen Lipidsenkern; Weg des Patienten vom Notarztwagen bis zur Lysetherapie. Fall: 52-jähriger Busfahrer, Raucher, Hypercholesterinämie, Vorderwand-STEMI. Ilias-Dateien liegen in „PoL 7“.",
+   "artikel": [
+    {
+     "t": "Koronare Herzkrankheit",
+     "id": "DS01bf",
+     "w": "KHK, stabile Angina pectoris, Diagnostik, Dauertherapie",
+     "anki": "nid:1671180799319 OR nid:1671182371059 OR nid:1671182620761 OR nid:1671182804498 OR nid:1671182901990 OR nid:1671183088425 OR nid:1671184131009 OR nid:1671184575968 OR nid:1671184754641 OR nid:1671184805090 OR nid:1671185150153 OR nid:1671185345626 OR nid:1671185502096 OR nid:1671185621707 OR nid:1671185890301 OR nid:1671186252503 OR nid:1671187385069 OR nid:1671187823815 OR nid:1671188124780 OR nid:1671188268332 OR nid:1671188411884 OR nid:1671188454898 OR nid:1671189163206 OR nid:1671189237223 OR nid:1671189341455 OR nid:1671189443636 OR nid:1671189611104 OR nid:1671191310875 OR nid:1671191589462 OR nid:1671192012466 OR nid:1671192187168 OR nid:1671192621439 OR nid:1760107840338 OR nid:1760108263148 OR nid:1762676053561 OR nid:1762676203522 OR note:Ankiphil* AMBOSS*:*DS01bf*",
+     "ankiN": 36
+    },
+    {
+     "t": "Akutes Koronarsyndrom",
+     "id": "p70L5h",
+     "w": "Symptome, EKG, Troponin; Vorgehen bei STE-ACS bis zur Reperfusion",
+     "anki": "nid:1670943885064 OR nid:1670944225962 OR nid:1670946008726 OR nid:1670946351959 OR nid:1670946416464 OR nid:1670948215395 OR nid:1670956420479 OR nid:1670956845130 OR nid:1670957158601 OR nid:1671003181114 OR nid:1671008166440 OR nid:1671009074519 OR nid:1671009688125 OR nid:1671009724722 OR nid:1671009825540 OR nid:1671010149923 OR nid:1671010474306 OR nid:1671010738374 OR nid:1671010774691 OR nid:1671011055028 OR nid:1671011339401 OR nid:1671012080640 OR nid:1760288041977 OR nid:1760288058583 OR nid:1760690213204 OR nid:1760691894231 OR note:Ankiphil* AMBOSS*:*p70L5h*",
+     "ankiN": 26
+    },
+    {
+     "t": "Myokardinfarkt",
+     "id": "wS0hbf",
+     "w": "Infarkt-EKG, Herzenzyme, Fibrinolyse (Thrombolytika); schon bei Patho-Mikroskopie",
+     "anki": "nid:1671013766307 OR nid:1671013807353 OR nid:1671014599319 OR nid:1671015312977 OR nid:1671015810466 OR nid:1671017421795 OR nid:1671018333509 OR nid:1671020927209 OR nid:1671020993124 OR nid:1671021094720 OR nid:1671021197497 OR nid:1671021256258 OR nid:1671022142710 OR nid:1671023332233 OR nid:1671023857862 OR nid:1671024706812 OR nid:1671025678090 OR nid:1671025798742 OR nid:1671027857615 OR nid:1671027922013 OR nid:1671028759777 OR nid:1671031400765 OR nid:1671031615949 OR nid:1671031904320 OR nid:1671032013148 OR nid:1671032165536 OR nid:1671037806954 OR nid:1671038920351 OR nid:1671039179392 OR nid:1671088986847 OR nid:1671089529512 OR nid:1671089684191 OR nid:1671090427209 OR nid:1671090796098 OR nid:1671091074596 OR nid:1671093458781 OR nid:1671093683150 OR nid:1671094408627 OR nid:1671094542806 OR nid:1671095274303 OR nid:1671095329367 OR nid:1671095421902 OR nid:1671096137617 OR nid:1671096273874 OR nid:1671096846461 OR nid:1671097912749 OR nid:1671098069367 OR nid:1671098215563 OR nid:1671100473850 OR nid:1671100735388 OR nid:1671102904429 OR nid:1671103029455 OR nid:1671103210997 OR nid:1671104481734 OR nid:1671118908138 OR nid:1671120808255 OR nid:1671120873909 OR nid:1671122035427 OR nid:1671180225651 OR nid:1671180625050 OR nid:1689697698873 OR nid:1714897700822 OR nid:1714897855781 OR nid:1714905237138 OR nid:1718093974829 OR nid:1760188538657 OR nid:1760188996633 OR nid:1760518921530 OR nid:1760519012294 OR nid:1760519093412 OR nid:1760519151822 OR nid:1760519384964 OR nid:1760519444381 OR nid:1760519511265 OR nid:1762696019072 OR note:Ankiphil* AMBOSS*:*wS0hbf*",
+     "ankiN": 75
+    },
+    {
+     "t": "Betablocker",
+     "id": "uN0p1g",
+     "w": "Wirkmechanismus, UAW, Kontraindikationen; schon bei POL Fall 1",
+     "anki": "nid:1665476752864 OR nid:1665476979242 OR nid:1665477191662 OR nid:1665477343221 OR nid:1665477548011 OR nid:1665477676673 OR nid:1665478076622 OR nid:1665479623883 OR nid:1665479814443 OR nid:1665479885191 OR nid:1665480258982 OR nid:1665480821098 OR nid:1665482098201 OR nid:1665482236975 OR nid:1665482323784 OR nid:1665482836051 OR nid:1665484205474 OR nid:1665485451329 OR nid:1665485753991 OR nid:1665485897284 OR nid:1666253122054 OR nid:1666253170485 OR nid:1666253204218 OR nid:1666253242989 OR nid:1666253329394 OR nid:1666253428078 OR nid:1666253485886 OR nid:1666253521329 OR nid:1666258034504 OR nid:1682596878169 OR nid:1710663676008 OR nid:1710692649191 OR nid:1710693150389 OR nid:1710693627553 OR nid:1710696056871 OR nid:1710696392657 OR note:Ankiphil* AMBOSS*:*uN0p1g*",
+     "ankiN": 36
+    },
+    {
+     "t": "Thrombozytenaggregationshemmer",
+     "id": "Um0bUg",
+     "w": "ASS, P2Y12-Hemmer, GP-IIb/IIIa-Antagonisten",
+     "anki": "nid:1665593188536 OR nid:1665593432413 OR nid:1665593484188 OR nid:1665593946641 OR nid:1665594616078 OR nid:1665594691317 OR nid:1665594751717 OR nid:1665594974966 OR nid:1665641562043 OR nid:1665641885558 OR nid:1665642320590 OR nid:1665643756549 OR nid:1665644062759 OR nid:1665644311243 OR nid:1665645846655 OR nid:1665646797862 OR nid:1666007104685 OR nid:1666101621142 OR nid:1666101625890 OR nid:1666256336202 OR nid:1666256436498 OR nid:1666256460292 OR nid:1666256471841 OR nid:1666256565083 OR nid:1666256574257 OR nid:1666258567613 OR nid:1711109906174 OR nid:1711111986671 OR nid:1760802002733 OR nid:1760871002251 OR note:Ankiphil* AMBOSS*:*Um0bUg*",
+     "ankiN": 30
+    },
+    {
+     "t": "Lipidsenker",
+     "id": "am0QVg",
+     "w": "Statine (HMG-CoA-Reduktasehemmer), Ezetimib, PCSK9-Hemmer, Fibrate",
+     "anki": "nid:1666788761134 OR nid:1666788782618 OR nid:1666788788530 OR nid:1666788794635 OR nid:1666788805850 OR nid:1666788815875 OR nid:1666791112266 OR nid:1666860379004 OR nid:1666866179324 OR nid:1666866879471 OR nid:1666866994244 OR nid:1666867684513 OR nid:1666867793341 OR nid:1666869477049 OR nid:1666870912413 OR nid:1666871273278 OR nid:1666871450587 OR nid:1666871655714 OR nid:1666871802263 OR nid:1666879642786 OR nid:1666881010859 OR nid:1666882178263 OR nid:1666882692944 OR nid:1666883251125 OR nid:1666884312521 OR nid:1666884376820 OR nid:1666884501557 OR nid:1666884589402 OR nid:1666884637164 OR nid:1666884778233 OR nid:1666884793745 OR nid:1666884803632 OR nid:1666884858830 OR nid:1666886885555 OR nid:1666886912380 OR nid:1666887021191 OR nid:1666887952642 OR nid:1666888067279 OR nid:1666888543683 OR nid:1666888653096 OR nid:1666889246550 OR nid:1666890083139 OR nid:1666890283562 OR nid:1666890821920 OR nid:1666897187137 OR nid:1666898025750 OR nid:1666898137422 OR nid:1666898962433 OR nid:1666899015731 OR nid:1666936646450 OR nid:1666936681309 OR nid:1666937056273 OR nid:1666937417841 OR nid:1666937990670 OR nid:1666938348079 OR nid:1666939610281 OR nid:1666940069472 OR nid:1666940075343 OR nid:1666940316520 OR nid:1666940829833 OR nid:1666940961164 OR nid:1666941113219 OR nid:1666941200270 OR nid:1761480302174 OR note:Ankiphil* AMBOSS*:*am0QVg*",
+     "ankiN": 64
     }
    ]
   }
