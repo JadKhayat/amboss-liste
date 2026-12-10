@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06",
+ "stand": "2026-12-10",
  "semester": {
   "WS 26/27": "1. klinisches Semester"
  },
@@ -1099,14 +1099,21 @@
    "zeit": "13:15",
    "fach": "Klinische Chemie",
    "kurs": "Seminar: Entzündung, Gammopathie",
-   "thema": "Laborchemie der Entzündung (Akute-Phase-Proteine, CRP, PCT, BSG, Leukozyten) und monoklonale Gammopathien (Serumelektrophorese, Immunfixation, freie Leichtketten, MGUS, Multiples Myelom, CRAB/SLiM-Kriterien). Seminarordner in Ilias ist leer; passende Vorlesungsfolien „Gammopathie“ (Schlüter, 23.10.) liegen jetzt in „Klinische Chemie/Material/Vorlesungsfolien“.",
+   "thema": "Nach den Seminarfolien (Fobker, klichi.uni-muenster.de, Stand 2022): Plasmaproteine bei Entzündung und Akute-Phase-Reaktion (zeitlicher Verlauf), CRP, BSG (Westergren, Einflussgrößen, Fehlerquellen), CRP vs. BSG, unklares Fieber, Differentialblutbild (bakteriell/viral/allergisch, Linksverschiebung), IL-6, Procalcitonin, Neopterin; Serumeiweißelektrophorese, poly- vs. monoklonale Gammopathie, Pseudo-M-Gradienten, Diagnostik und Komplikationen des Multiplen Myeloms (Immunfixation, Bence-Jones, Stadien, ISS), freie Leichtketten, MGUS. Fälle: Wundinfektion nach OP, Sturzsenkung, Bence-Jones-Myelom. Folien liegen in „Klinische Chemie/Material/Seminarfolien“.",
    "artikel": [
     {
      "t": "Fieber und Entzündungsreaktionen",
      "id": "j50_Pg",
-     "w": "Entzündungsparameter: CRP, PCT, BSG, Akute-Phase-Reaktion",
+     "w": "Entzündungsparameter: CRP, PCT, IL-6, BSG, Akute-Phase-Reaktion",
      "anki": "nid:1719813968276 OR nid:1719814058284 OR nid:1719814225865 OR nid:1719814370655 OR nid:1719814553562 OR nid:1719814644088 OR nid:1719815115007 OR note:Ankiphil* AMBOSS*:*j50_Pg*",
      "ankiN": 7
+    },
+    {
+     "t": "Grundlagen der Hämatologie",
+     "id": "ln0vtg",
+     "w": "Differentialblutbild: Neutrophilie, Linksverschiebung, Lymphozytose, Eosinophilie, Monozytose (Seminarfolie 34)",
+     "anki": "nid:1739537847251 OR nid:1739537965936 OR nid:1745401661920 OR note:Ankiphil* AMBOSS*:*ln0vtg*",
+     "ankiN": 3
     },
     {
      "t": "Proteinanalytik",
@@ -1121,6 +1128,13 @@
      "w": "Monoklonale Gammopathie, MGUS, Diagnostik (M-Gradient, Bence-Jones)",
      "anki": "nid:1719233627061 OR nid:1719233835545 OR nid:1719234144050 OR nid:1719234239567 OR nid:1719234360323 OR nid:1719234475383 OR nid:1719234669476 OR nid:1719234918924 OR nid:1719235087278 OR nid:1719235179332 OR nid:1719235242344 OR nid:1719236354666 OR nid:1719236470480 OR nid:1719236573382 OR nid:1719236939449 OR nid:1719237002778 OR nid:1719237155067 OR nid:1719237196767 OR nid:1719237349978 OR nid:1719237770807 OR nid:1719238198073 OR nid:1719238338812 OR nid:1719238466376 OR nid:1719238721629 OR nid:1719238849566 OR nid:1719239406754 OR nid:1719239579862 OR nid:1719239795080 OR nid:1719239834153 OR nid:1724527113130 OR nid:1724576842000 OR nid:1724577117842 OR nid:1724577432871 OR note:Ankiphil* AMBOSS*:*5T0ir2*",
      "ankiN": 33
+    },
+    {
+     "t": "Infektiöse Mononukleose",
+     "id": "Lf0w52",
+     "w": "Lymphozytose bei viraler Infektion; in den Altklausuren SS25, SS26, WS25/26 als Fall gefragt",
+     "anki": "nid:1723223291031 OR nid:1723223653294 OR nid:1723223758067 OR nid:1723223827205 OR nid:1723223915702 OR nid:1723224049836 OR nid:1723224380894 OR nid:1723224664709 OR nid:1723224766619 OR nid:1723224977693 OR nid:1723225260037 OR nid:1723225891557 OR nid:1723225962832 OR nid:1723226163264 OR nid:1723226351781 OR nid:1723227368411 OR nid:1723227614323 OR note:Ankiphil* AMBOSS*:*Lf0w52*",
+     "ankiN": 17
     }
    ]
   },
