@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "semester": {
   "WS 26/27": "1. klinisches Semester"
  },
@@ -1189,6 +1189,124 @@
      "ankiN": 64
     }
    ]
+  },
+  {
+   "id": "2026-12-14-patho-mikro-3",
+   "datum": "2026-12-14",
+   "zeit": "08:30",
+   "fach": "Allgemeine Pathologie",
+   "kurs": "Mikroskopie, Thema 3: Entzündung",
+   "thema": "Präparate laut Mikro-Skript: 035 Epikarditis/Perikarditis · Z517 ulzerophlegmonöse Appendizitis · Z659 Tonsillitis · Z647 Herdpneumonie · Z513 Sarkoidose (des Lymphknotens)",
+   "artikel": [
+    {
+     "t": "Perikarditis",
+     "id": "Gu0Bs3",
+     "w": "035, fibrinöse Epikarditis/Perikarditis",
+     "anki": "nid:1671530439565 OR nid:1671545455450 OR nid:1671553872946 OR nid:1671554889013 OR nid:1671555068966 OR nid:1671555300185 OR nid:1671556096623 OR nid:1671556863595 OR nid:1671557501230 OR nid:1671561341494 OR nid:1671563860003 OR nid:1671564523524 OR nid:1671571893111 OR nid:1671574454222 OR nid:1716237250673 OR note:Ankiphil* AMBOSS*:*Gu0Bs3*",
+     "ankiN": 15
+    },
+    {
+     "t": "Appendizitis",
+     "id": "a30QSf",
+     "w": "Z517, ulzerophlegmonöse Entzündung",
+     "anki": "nid:1678958973936 OR nid:1678959640223 OR nid:1678959878253 OR nid:1678960023985 OR nid:1678960685788 OR nid:1678960992086 OR nid:1678961337863 OR nid:1678961582200 OR nid:1678963401359 OR nid:1678964023778 OR nid:1678964959459 OR nid:1678965957612 OR nid:1678966580965 OR nid:1678966936519 OR nid:1678968507350 OR nid:1678972735881 OR nid:1678972981757 OR nid:1678973290553 OR nid:1678974146193 OR nid:1678974431892 OR nid:1760710736971 OR nid:1760712877616 OR nid:1760712928574 OR nid:1760713014108 OR nid:1760713041560 OR nid:1760713085097 OR nid:1761045974601 OR note:Ankiphil* AMBOSS*:*a30QSf*",
+     "ankiN": 27
+    },
+    {
+     "t": "Akute bakterielle Tonsillopharyngitis",
+     "id": "wj0hcT",
+     "w": "Z659, Tonsillitis",
+     "anki": "nid:1727078909421 OR nid:1727078996272 OR nid:1727079120394 OR nid:1727079608793 OR nid:1727079894923 OR nid:1727080491235 OR nid:1727082374551 OR nid:1727082751186 OR nid:1727085809099 OR nid:1727086126707 OR nid:1727086646788 OR nid:1727086696034 OR nid:1727086946591 OR note:Ankiphil* AMBOSS*:*wj0hcT*",
+     "ankiN": 13
+    },
+    {
+     "t": "Pneumonie",
+     "id": "mh0Vef",
+     "w": "Z647, Herdpneumonie (Bronchopneumonie)",
+     "anki": "nid:1672669944159 OR nid:1672670933943 OR nid:1672673150380 OR nid:1672673291812 OR nid:1672673926364 OR nid:1672674059974 OR nid:1672729869262 OR nid:1672730380053 OR nid:1672730556501 OR nid:1672732827793 OR nid:1672735405640 OR nid:1672739397363 OR nid:1672742051466 OR nid:1672742327995 OR nid:1672742604525 OR nid:1672743215808 OR nid:1672743827091 OR nid:1672743870810 OR nid:1672743914529 OR nid:1672745419643 OR nid:1672747393308 OR nid:1672747530171 OR nid:1672753628329 OR nid:1672770291389 OR nid:1672770566237 OR nid:1672770634191 OR nid:1672770997730 OR nid:1672771394362 OR nid:1672822543818 OR nid:1672822656687 OR nid:1672822782769 OR nid:1672822970040 OR nid:1672823769252 OR nid:1672823845847 OR nid:1672823922443 OR nid:1672824226928 OR nid:1753881645699 OR nid:1753882206981 OR nid:1761907253421 OR nid:1762939396253 OR nid:1769167933249 OR nid:1769181071231 OR note:Ankiphil* AMBOSS*:*mh0Vef*",
+     "ankiN": 42
+    },
+    {
+     "t": "Sarkoidose",
+     "id": "Mh0Mef",
+     "w": "Z513, epitheloidzellige Granulome ohne Verkäsung",
+     "anki": "nid:1673423590774 OR nid:1673423763075 OR nid:1673425290360 OR nid:1673425879023 OR nid:1673426064162 OR nid:1673426413371 OR nid:1673427976094 OR nid:1673429086298 OR nid:1673429253323 OR nid:1673429320293 OR nid:1673429349323 OR nid:1673429449339 OR nid:1673431113108 OR nid:1673431250656 OR nid:1673431388205 OR nid:1673431603126 OR nid:1673436394198 OR nid:1673437333862 OR nid:1673438956545 OR nid:1673440988835 OR nid:1673441182661 OR nid:1673441317622 OR nid:1673452687757 OR nid:1673455072501 OR nid:1673457768544 OR nid:1673458539571 OR nid:1673458759107 OR nid:1673458957201 OR nid:1673459193623 OR nid:1673459953713 OR nid:1673461473312 OR nid:1673461646300 OR nid:1673464096213 OR nid:1714992485631 OR nid:1753872166171 OR note:Ankiphil* AMBOSS*:*Mh0Mef*",
+     "ankiN": 35
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-patho-mikro-4",
+   "datum": "2026-12-14",
+   "zeit": "09:15",
+   "fach": "Allgemeine Pathologie",
+   "kurs": "Mikroskopie, Thema 4: Mamma/Lunge",
+   "thema": "Präparate laut Mikro-Skript: Fibroadenom (SP10-16) · Z657 invasives duktales Mammakarzinom · Z720 invasives lobuläres Mammakarzinom · SP10-15 muzinöses Mammakarzinom · Z699 Adenokarzinom der Lunge",
+   "artikel": [
+    {
+     "t": "Entzündliche und benigne Veränderungen der Mamma",
+     "id": "Ak0RqT",
+     "w": "SP10-16, Fibroadenom",
+     "anki": "nid:1723021693381 OR nid:1723021917461 OR nid:1723022894968 OR nid:1723022991100 OR note:Ankiphil* AMBOSS*:*Ak0RqT*",
+     "ankiN": 4
+    },
+    {
+     "t": "Mammakarzinom",
+     "id": "_k05qT",
+     "w": "Z657, Z720, SP10-15: duktal (NST), lobulär, muzinös",
+     "anki": "nid:1721124866706 OR nid:1721125848721 OR nid:1721125860494 OR nid:1721125913713 OR nid:1721125921953 OR nid:1721126279866 OR nid:1721126659917 OR nid:1721127453604 OR nid:1721127618113 OR nid:1721127755615 OR nid:1721128454746 OR nid:1721129228904 OR nid:1721132185754 OR nid:1721132335624 OR nid:1721132347725 OR nid:1721132931402 OR nid:1721133207161 OR nid:1721133641032 OR nid:1721133843368 OR nid:1721134026018 OR nid:1721134187235 OR nid:1721134478113 OR nid:1721134759226 OR nid:1721134845895 OR nid:1721134932751 OR nid:1721135004501 OR nid:1721135034480 OR nid:1721135819444 OR nid:1721136044466 OR nid:1721137844760 OR nid:1721138038321 OR nid:1721138240727 OR nid:1721138456975 OR nid:1721138605340 OR nid:1721138889506 OR nid:1721139046328 OR nid:1721139592043 OR nid:1721139820354 OR nid:1721139954453 OR nid:1721140396405 OR nid:1721140612390 OR nid:1721140876972 OR nid:1721141005648 OR nid:1721141228819 OR nid:1721141322502 OR nid:1721142169982 OR nid:1721142709347 OR nid:1721142970453 OR nid:1721143032350 OR nid:1721143249086 OR nid:1721143289849 OR nid:1721144632996 OR nid:1721144875444 OR nid:1721145049120 OR nid:1721145614675 OR nid:1721146216059 OR nid:1721146264996 OR nid:1721146533479 OR nid:1721146726141 OR nid:1721146858422 OR nid:1721147045475 OR nid:1721148965723 OR nid:1721149910884 OR nid:1721153823253 OR nid:1721154338079 OR nid:1721154411426 OR nid:1721154781187 OR nid:1721154921559 OR nid:1727173560414 OR note:Ankiphil* AMBOSS*:*_k05qT*",
+     "ankiN": 69
+    },
+    {
+     "t": "Lungenkarzinom",
+     "id": "nh07ef",
+     "w": "Z699, Adenokarzinom, histologische Typen",
+     "anki": "nid:1673095577468 OR nid:1673095654652 OR nid:1673095839765 OR nid:1673096250196 OR nid:1673096463113 OR nid:1673096610124 OR nid:1673096953318 OR nid:1673097660569 OR nid:1673097980741 OR nid:1673099490869 OR nid:1673100267736 OR nid:1673101629961 OR nid:1673101868097 OR nid:1673102106233 OR nid:1673104351144 OR nid:1673104785831 OR nid:1673105295246 OR nid:1673105535806 OR nid:1673105822600 OR nid:1673107450784 OR nid:1673108258550 OR nid:1673108557645 OR nid:1673109245208 OR nid:1673109476867 OR nid:1673109649631 OR nid:1673109871023 OR nid:1673110515417 OR nid:1673110916183 OR nid:1673111075803 OR nid:1673111994518 OR nid:1673112099971 OR nid:1673112559734 OR nid:1673113183169 OR nid:1673113977913 OR nid:1673115882707 OR nid:1673116835104 OR nid:1673118213190 OR nid:1673118309863 OR nid:1673118390371 OR nid:1673118961292 OR nid:1673168430727 OR nid:1673168573337 OR nid:1673169817161 OR nid:1673170122329 OR nid:1673170824100 OR nid:1673170874773 OR nid:1673171829127 OR nid:1673172017548 OR nid:1673172817737 OR nid:1673173159599 OR nid:1673173284236 OR nid:1673173996396 OR nid:1673174497886 OR nid:1673177423349 OR nid:1673177481196 OR nid:1673177898670 OR nid:1673177990169 OR nid:1673179745598 OR nid:1673179876990 OR nid:1673185388854 OR nid:1673185429109 OR nid:1673185625540 OR nid:1673185961700 OR nid:1673186296644 OR nid:1673186841954 OR nid:1673186898652 OR nid:1673187102675 OR nid:1673187409846 OR nid:1673187785757 OR nid:1673195542938 OR nid:1673196656961 OR nid:1673250911986 OR nid:1673251930261 OR nid:1673252794502 OR nid:1673253698220 OR nid:1673254081569 OR note:Ankiphil* AMBOSS*:*nh07ef*",
+     "ankiN": 76
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-skillslab-12",
+   "datum": "2026-12-15",
+   "zeit": "10:15",
+   "termine": 2,
+   "fach": "Skills Lab",
+   "kurs": "Termin 12: Infusion, Injektion und Hygiene Teil 3 (keine Klausur)",
+   "thema": "Infusionen richten (SOP), Medikamente hygienisch aufziehen, gegenseitig s.c.- und i.m.-Injektion (M. deltoideus); dazu Hygiene. Modul durcharbeiten, Pre-Test bestehen, Bescheinigung mitbringen. Unterlagen in „Skillslab/12 Infusion, Injektion und Hygiene Teil 3“. Skills Lab ist kein Klausurfach.",
+   "artikel": [
+    {
+     "t": "Flüssigkeits- und Volumentherapie",
+     "id": "fM0kLg",
+     "w": "Infusionslösungen (kristalloid, kolloidal)",
+     "anki": "nid:1726843938960 OR nid:1726844228116 OR nid:1726844245818 OR nid:1726844260676 OR nid:1726844710737 OR nid:1726845077882 OR nid:1726845838148 OR nid:1726845961652 OR nid:1726846772754 OR nid:1754943459544 OR nid:1762434132459 OR nid:1762434738229 OR nid:1762500994784 OR nid:1762501326301 OR nid:1762501579066 OR note:Ankiphil* AMBOSS*:*fM0kLg*",
+     "ankiN": 15
+    },
+    {
+     "t": "Impfungen allgemein",
+     "id": "_m05Rg",
+     "w": "i.m.- und s.c.-Applikation, Injektionsort M. deltoideus",
+     "anki": "nid:1723389777595 OR nid:1723389837320 OR nid:1723390129908 OR nid:1723390264992 OR nid:1723391791758 OR nid:1723391957540 OR nid:1723393850464 OR nid:1723394036359 OR nid:1723394449387 OR nid:1723394873108 OR nid:1723412545682 OR note:Ankiphil* AMBOSS*:*_m05Rg*",
+     "ankiN": 11
+    },
+    {
+     "t": "Antisepsis",
+     "id": "WQ0PEf",
+     "w": "Hände- und Hautdesinfektion vor Injektion",
+     "anki": "nid:1723473350174 OR nid:1723473356940 OR nid:1723474007592 OR nid:1723474586296 OR nid:1723475749891 OR nid:1723475923186 OR nid:1723476027450 OR nid:1723476152377 OR nid:1723476306629 OR nid:1723478743167 OR nid:1723479002902 OR note:Ankiphil* AMBOSS*:*WQ0PEf*",
+     "ankiN": 11
+    }
+   ],
+   "keineKlausur": true
+  },
+  {
+   "id": "2026-12-18-pol-9",
+   "datum": "2026-12-18",
+   "zeit": "14:15",
+   "fach": "Allgemeine Pharmakologie",
+   "kurs": "POL-Kurs: Fall 8 (Pauline Ehrlich)",
+   "thema": "Lernziele noch nicht in Ilias (Stand 11.12.: Ordner „Fall 8“ hat nur Falldarstellung und weitere Befunde). Fall: 8-jähriges Mädchen, nach einer Woche Erkältung plötzlich hohes Fieber, Schüttelfrost und Atemnot; Rasselgeräusche und Verschattung rechts, Leukozyten und CRP erhöht – Verdacht auf ambulant erworbene Pneumonie. Ilias-Dateien liegen in „PoL 8“.",
+   "artikel": []
   }
  ]
 }
