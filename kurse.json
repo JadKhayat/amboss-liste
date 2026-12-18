@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "semester": {
   "WS 26/27": "1. klinisches Semester"
  },
@@ -1327,6 +1327,56 @@
      "w": "Grundlagen: Erreger, Einteilung, Klinik und Diagnostik",
      "anki": "nid:1672669944159 OR nid:1672670933943 OR nid:1672673150380 OR nid:1672673291812 OR nid:1672673926364 OR nid:1672674059974 OR nid:1672729869262 OR nid:1672730380053 OR nid:1672730556501 OR nid:1672732827793 OR nid:1672735405640 OR nid:1672739397363 OR nid:1672742051466 OR nid:1672742327995 OR nid:1672742604525 OR nid:1672743215808 OR nid:1672743827091 OR nid:1672743870810 OR nid:1672743914529 OR nid:1672745419643 OR nid:1672747393308 OR nid:1672747530171 OR nid:1672753628329 OR nid:1672770291389 OR nid:1672770566237 OR nid:1672770634191 OR nid:1672770997730 OR nid:1672771394362 OR nid:1672822543818 OR nid:1672822656687 OR nid:1672822782769 OR nid:1672822970040 OR nid:1672823769252 OR nid:1672823845847 OR nid:1672823922443 OR nid:1672824226928 OR nid:1753881645699 OR nid:1753882206981 OR nid:1761907253421 OR nid:1762939396253 OR nid:1769167933249 OR nid:1769181071231 OR note:Ankiphil* AMBOSS*:*mh0Vef*",
      "ankiN": 42
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-patho-makro",
+   "datum": "2026-12-21",
+   "zeit": "08:30",
+   "termine": 2,
+   "fach": "Allgemeine Pathologie",
+   "kurs": "Praktikum: Diskussionsmikroskop/Schnellschnitt und Makroskopie",
+   "thema": "Methoden der Pathologie: Gewebeentnahme und Fixierung, intraoperativer Schnellschnitt am Diskussionsmikroskop, Makroskopie und Zuschnitt, Färbungen (Vorlesungen 2–4, Folien „3 AP Vorlesung Makroskopie und IHC“ in Material/Vorlesung). Laut MCM Jads Termin (Gruppe PP2, eigenen Kittel mitbringen); Ilias-Ordner beider Kurse leer.",
+   "artikel": [
+    {
+     "t": "Untersuchungsmethoden in der Pathologie",
+     "id": "dP0odT",
+     "w": "Schnellschnitt (Gefrierschnitt), Fixierung, Makroskopie, Färbungen",
+     "anki": false,
+     "ankiN": 0
+    },
+    {
+     "t": "Allgemeine Onkologie",
+     "id": "WM0Png",
+     "w": "Dignität, TNM, R-Klassifikation (Resektionsränder im Schnellschnitt)",
+     "anki": "nid:1732736475799 OR note:Ankiphil* AMBOSS*:*WM0Png*",
+     "ankiN": 1
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-klinchemie-laborfuehrung",
+   "datum": "2026-12-21",
+   "zeit": "14:00",
+   "fach": "Klinische Chemie",
+   "kurs": "Laborführung in der Klinischen Chemie",
+   "thema": "Führung durch das Zentrallabor (UKM, Ebene 05-Ost). Ilias des Termins leer; passend aus den Vorlesungsfolien (Fobker): Präanalytik (Einflussgrößen vs. Störfaktoren, Hämolyse/Lipämie, Referenzbereiche), Qualitätskontrolle nach RiliBÄK (Präzision, Richtigkeit, Ringversuche), immunologische Labormethoden (Immunoassays, Nephelometrie/Turbidimetrie). Folien liegen in „Klinische Chemie/Material/Vorlesungsfolien“.",
+   "artikel": [
+    {
+     "t": "Laboratoriumsmedizin",
+     "id": "Ln0wFg",
+     "w": "Grundlagen der Laboranalyse: Präanalytik, Einflussgrößen/Störfaktoren, Referenzbereich",
+     "anki": false,
+     "ankiN": 0
+    },
+    {
+     "t": "Biochemische Labormethoden",
+     "id": "Y60njS",
+     "w": "Proteinanalytik: ELISA, Immunoassays, Elektrophorese; PCR",
+     "vk": true,
+     "anki": "nid:1581232837564 OR nid:1581233018498 OR nid:1581233382990 OR nid:1581233713675 OR nid:1581233886433 OR nid:1581234220530 OR nid:1581234311267 OR nid:1581234364787 OR nid:1581234519680 OR nid:1581234834950 OR nid:1581235213945 OR nid:1581235986184 OR nid:1754913363971 OR note:Ankiphil* AMBOSS*:*Y60njS*",
+     "ankiN": 13
     }
    ]
   }
