@@ -8,6 +8,7 @@ Amboss-Kapitel zur Vorbereitung auf die Pflichtkurse im klinischen Abschnitt (Un
 - `supabase.sql`: Nutzer mit PIN, Haken und Privatsphäre (vollständige Einrichtung)
 - `supabase-update.sql`: Update für eine bestehende Datenbank (Privatsphäre, PIN ändern)
 - `supabase-sicherung.sql`: Sicherung der Lernstände (Verlauf jeder Änderung, Wiederherstellen per SQL)
+- `supabase-export.sql`: Export aller Lernstände mit geheimem Schlüssel (für die tägliche Sicherung als Datei) und Zurückspielen einer solchen Datei
 
 ## Semester
 
