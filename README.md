@@ -7,6 +7,7 @@ Amboss-Kapitel zur Vorbereitung auf die Pflichtkurse im klinischen Abschnitt (Un
 - `dateien.json` und Ordner `skripte/`: Skripte und Unterlagen für den Tab „Skripte“
 - `supabase.sql`: Nutzer mit PIN, Haken und Privatsphäre (vollständige Einrichtung)
 - `supabase-update.sql`: Update für eine bestehende Datenbank (Privatsphäre, PIN ändern)
+- `supabase-sicherung.sql`: Sicherung der Lernstände (Verlauf jeder Änderung, Wiederherstellen per SQL)
 
 ## Semester
 
